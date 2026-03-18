@@ -1,0 +1,20 @@
+/* 深色模式 —— 正确覆盖变量 */
+body.dark-theme {
+  --text-color: #f0f0f0;
+  --bg-color: #121212;
+  --text-gray: #a0a0a0;
+
+  --canvas-color: #aaa;
+}
+
+body.dark-theme .nav-links a {
+  color: var(--text-color);
+}
+
+body.dark-theme .logo {
+  color: var(--primary-blue);
+}
+
+canvas.dark-theme {
+  background-color: var(--bg-color);
+}

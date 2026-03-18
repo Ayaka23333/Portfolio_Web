@@ -1,0 +1,15 @@
+portfolio/
+├── index.html          # 主页面
+├── css/
+│   ├── style.css       # 主样式文件
+│   ├── dark-mode.css   # 暗黑模式样式
+│   └── responsive.css  # 响应式样式
+├── js/
+│   ├── main.js         # 主逻辑
+│   ├── dark-mode.js    # 暗黑模式切换
+│   └── animations.js  # 动画效果
+├── images/             # 图片资源
+├── projects/           # 项目展示页面
+│   ├── project1.html
+│   └── project2.html
+└── assets/             # 其他资源（图标、字体等）

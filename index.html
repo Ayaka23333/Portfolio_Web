@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile - Ayaka</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/dark-theme.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script defer src="js/background.js"></script>
+    <script defer src="js/main.js"></script>
+    <script defer src="js/dark-mode.js"></script>
+    <script defer src="js/animations.js"></script>
+</head>
+<body>
+    <!-- 页面过渡加载动画 -->
+    <div id="page-transition-loader">
+        <div class="loader-spinner"></div>
+    </div>
+
+    <canvas id="bg-canvas"></canvas>
+    
+    <div class="site-wrapper">
+        <header>
+            <nav class="navbar">
+                <div class="logo">
+                    <div class="logo-icon"></div>
+                    <span class="logo-text">Ayaka Profile</span>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="about.html" id="about-link">About</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#achievements">Achievements</a></li>
+                    <li><a href="#contact" class="active">Contact</a></li>
+                    <!-- 主题切换按钮 -->
+                    <li>
+                        <label class="switch">
+                            <input type="checkbox" id="theme-toggle">
+                            <span class="slider"></span>
+                        </label>
+                    </li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <section class="hero-section">
+                <!-- Background decorative crosses (left side) -->
+                <div class="decorations">
+                    <div class="crosses"></div>
+                </div>
+
+                <div class="hero-content">
+                    <p class="greeting">Hi, my name is</p>
+                    <h1 class="name">Ayaka.</h1>
+                    <h2 class="subtitle">I build things for the web</h2>
+                    <p class="description">
+                        To<br>Be Great.<br>Be Fantastic.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#resume" class="btn-resume">Resume</a>
+                        <div class="social-links">
+                            <a href="#" class="social-icon"><i class="fab fa-github"></i></a>
+                            <a href="#" class="social-icon"><i class="fa-brands fa-qq"></i></a>
+                            <a href="#" class="social-icon"><i class="fa-brands fa-weixin"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="hero-image-container">
+                    <div class="avatar-card">
+                        <img src="img/t1.jpg" alt="Ayaka Avatar" class="avatar">
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+</body>
+</html>
