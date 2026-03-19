@@ -3,7 +3,7 @@ body.dark-theme {
   --text-color: #f0f0f0;
   --bg-color: #121212;
   --text-gray: #a0a0a0;
-
+  --primary-color: #64b5f6;
   --canvas-color: #aaa;
 }
 
@@ -11,8 +11,12 @@ body.dark-theme .nav-links a {
   color: var(--text-color);
 }
 
+body.dark-theme .nav-links a:hover {
+  color: var(--primary-color);
+}
+
 body.dark-theme .logo {
-  color: var(--primary-blue);
+  color: var(--primary-color);
 }
 
 canvas.dark-theme {

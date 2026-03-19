@@ -321,30 +321,172 @@ body.dark-theme header {
     box-shadow: 0 4px 10px rgba(24, 144, 255, 0.2);
 }
 
-/* Avatar Card */
+/* Hero Image / Social Card Container */
 .hero-image-container {
     flex: 1;
     display: flex;
     justify-content: flex-end;
 }
 
-.avatar-card {
-    background: #1e1e1e;
-    border-radius: 20px;
-    padding: 1rem;
-    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
-    position: relative;
-    /* Adding a subtle border/glow */
-    border: 1px solid rgba(255, 255, 255, 0.05);
+.card { 
+  position: relative; 
+  width: 250px; 
+  height: 250px; 
+  background: lightgrey; 
+  border-radius:80px; 
+  overflow: hidden; 
+  box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px; 
+  transition: all 1s ease-in-out; 
+  border: 2px solid rgb(255, 255, 255); 
+} 
+
+.background { 
+  position: absolute; 
+  inset: 0; 
+  background-image: url('../img/t1.jpg');
+  background-size: cover;
+  transition: filter 0.3s ease;
+} 
+.background:hover {
+  filter: blur(5px);
 }
 
-.avatar {
-    width: 300px;
-    height: 300px;
-    border-radius: 15px;
-    object-fit: cover;
-    display: block;
-}
+.card .logo { 
+  position: absolute; 
+  right: 50%; 
+  bottom: 50%; 
+  transform: translate(50%, 50%); 
+  transition: all 0.6s ease-in-out; 
+  font-size: 1.3em; 
+  font-weight: 600; 
+  color: #0f0f0f; 
+  letter-spacing: 3px; 
+} 
+
+.card .logo .logo-svg { 
+  fill: rgb(6, 6, 6); 
+  width: 30px; 
+  height: 30px; 
+} 
+
+.icon { 
+  display: inline-block; 
+  width: 20px; 
+  height: 20px; 
+} 
+
+.icon .svg { 
+  fill: rgba(2, 2, 2, 0.797); 
+  width: 100%; 
+  transition: all 0.5s ease-in-out; 
+} 
+
+.box { 
+  position: absolute; 
+  padding: 10px; 
+  text-align: right; 
+  background: rgba(255, 255, 255, 0.389); 
+  border-top: 2px solid rgb(255, 255, 255); 
+  border-right: 1px solid white; 
+  border-radius: 10% 13% 42% 0%/10% 12% 75% 0%; 
+  box-shadow: rgba(100, 100, 111, 0.364) -7px 7px 29px 0px; 
+  transform-origin: bottom left; 
+  transition: all 1s ease-in-out; 
+} 
+
+.box::before { 
+  content: ""; 
+  position: absolute; 
+  inset: 0; 
+  border-radius: inherit; 
+  opacity: 0; 
+  transition: all 0.5s ease-in-out; 
+} 
+
+.box:hover .svg { 
+  fill: white; 
+} 
+
+.box1 { 
+  width: 70%; 
+  height: 70%; 
+  bottom: -70%; 
+  left: -70%; 
+} 
+
+.box1::before { 
+  background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #ff53d4 60%, #62c2fe 90%); 
+} 
+
+.box1:hover::before { 
+  opacity: 1; 
+} 
+
+.box1:hover .icon .svg { 
+  filter: drop-shadow(0 0 5px white); 
+} 
+
+.box2 { 
+  width: 50%; 
+  height: 50%; 
+  bottom: -50%; 
+  left: -50%; 
+  transition-delay: 0.2s; 
+} 
+
+.box2::before { 
+  background: radial-gradient(circle at 30% 107%, #91e9ff 0%, #00ACEE 90%); 
+} 
+
+.box2:hover::before { 
+  opacity: 1; 
+} 
+
+.box2:hover .icon .svg { 
+  filter: drop-shadow(0 0 5px white); 
+} 
+
+.box3 { 
+  width: 30%; 
+  height: 30%; 
+  bottom: -30%; 
+  left: -30%; 
+  transition-delay: 0.4s; 
+} 
+
+.box3::before { 
+  background: radial-gradient(circle at 30% 107%, #969fff 0%, #b349ff 90%); 
+} 
+
+.box3:hover::before { 
+  opacity: 1; 
+} 
+
+.box3:hover .icon .svg { 
+  filter: drop-shadow(0 0 5px white); 
+} 
+
+.box4 { 
+  width: 10%; 
+  height: 10%; 
+  bottom: -10%; 
+  left: -10%; 
+  transition-delay: 0.6s; 
+} 
+
+.card:hover { 
+  transform: scale(1.1); 
+} 
+
+.card:hover .box { 
+  bottom: -1px; 
+  left: -1px; 
+} 
+
+.card:hover .logo { 
+  transform: translate(90px, -70px); 
+  letter-spacing: 0px; 
+} 
 
 /* Decorations (The crosses on the left) */
 .decorations {
@@ -380,5 +522,189 @@ body.dark-theme header {
     .nav-links {
         display: none;
         /* simple mobile hide for now */
+    }
+}
+
+/* Modal Cards Hover Effect Container */
+.cards {
+    display: flex;
+    flex-direction: row;  /* 改为row */
+    justify-content: center;  /* 水平居中 */
+    gap: 15px;
+    flex-wrap: wrap;  /* 支持换行 */
+}
+
+.cards .red {
+    background-color: #f43f5e;
+}
+
+.cards .blue {
+    background-color: #3b82f6;
+}
+
+.cards .green {
+    background-color: #22c55e;
+}
+
+.cards .card {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+    height: 220px;
+    width: 160px;
+    border-radius: 10px;
+    color: white;
+    cursor: pointer;
+    transition: 400ms;
+    position: relative;
+    overflow: hidden;
+}
+
+.cards .card p.tip {
+    font-size: 1em;
+    font-weight: 700;
+    transition: all 400ms;
+    position: absolute;
+    z-index: 2;
+}
+
+.cards .card p.second-text {
+    font-size: .7em;
+}
+
+.cards .card:hover {
+    transform: scale(1.1, 1.1);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+}
+
+.cards:hover > .card:not(:hover) {
+    filter: blur(10px);
+    transform: scale(0.9, 0.9);
+}
+
+/* Image reveal on hover */
+.cards .card .card-img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit:fill;
+    opacity: 0;
+    transition: opacity 400ms ease;
+    z-index: 1;
+}
+
+.cards .card:hover .card-img {
+    opacity: 1;
+}
+
+.cards .card:hover p.tip {
+    opacity: 0; /* Hide text when image shows */
+}
+
+/* Modal Styles */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.7);
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    transition: opacity 0.3s ease;
+}
+
+.modal-overlay.active {
+    display: flex;
+    opacity: 1;
+}
+
+.modal-content {
+    background-color: var(--bg-color);
+    border-radius: 15px;
+    padding: 2rem;
+    max-width: 600px;
+    width: 90%;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+    position: relative;
+    transform: translateY(-20px) scale(0.8);
+    opacity: 0;
+    transition: opacity 0.2s ease;
+}
+
+.modal-overlay.active .modal-content {
+    animation: jellyBounce 0.6s ease-out forwards;
+    opacity: 1;
+}
+
+@keyframes jellyBounce {
+    0% {
+        transform: translateY(-20px) scale(0.8);
+    }
+    40% {
+        transform: translateY(0) scale(1.05);
+    }
+    60% {
+        transform: translateY(0) scale(0.95);
+    }
+    80% {
+        transform: translateY(0) scale(1.02);
+    }
+    100% {
+        transform: translateY(0) scale(1);
+    }
+}
+
+@keyframes jellyBounceOut {
+    0% {
+        transform: translateY(0) scale(1);
+    }
+    40% {
+        transform: translateY(0) scale(1.05);
+    }
+    100% {
+        transform: translateY(-20px) scale(0.8);
+        opacity: 0;
+    }
+}
+
+.close-modal {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    font-size: 1.5rem;
+    cursor: pointer;
+    color: var(--text-gray);
+    transition: color 0.3s ease;
+}
+
+.close-modal:hover {
+    color: var(--primary-blue);
+}
+
+.modal-content h2 {
+    text-align: center;
+    margin-bottom: 2rem;
+    color: var(--primary-blue);
+}
+
+.modal-cards-container {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+}
+
+@media (max-width: 768px) {
+    .modal-cards-container {
+        flex-direction: column;
+        align-items: center;
     }
 }

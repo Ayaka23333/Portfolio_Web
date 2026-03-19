@@ -1,4 +1,4 @@
-// 点击链接时的平滑滚动 (排除页面跳转的链接)
+// 平滑滚动
 document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     anchor.addEventListener('click', function (e) {
         e.preventDefault();
@@ -6,7 +6,7 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
         if (target) {
             target.scrollIntoView({
                 behavior: 'smooth',
-                block: 'center'
+                block: 'start'
             });
         }
     });
@@ -22,29 +22,75 @@ window.addEventListener('scroll', () => {
     }
 });
 
-// 页面跳转加载动画
-const aboutLink = document.getElementById('about-link');
-const loader = document.getElementById('page-transition-loader');
+// Contact Modal Logic
+const contactModal = document.getElementById('contact-modal');
+const contactLink = document.querySelector('a[href="#contact"]');
+const closeModal = document.querySelector('.close-modal');
 
-if (aboutLink && loader) {
-    aboutLink.addEventListener('click', (e) => {
-        e.preventDefault(); // 阻止立即跳转
-        const targetUrl = aboutLink.getAttribute('href');
-        
-        // 显示加载动画
-        loader.classList.add('active');
-        
-        // 延迟跳转以播放动画
-        setTimeout(() => {
-            window.location.href = targetUrl;
-        }, 500); // 500ms后跳转
+// Open modal function
+function openContactModal() {
+    if (contactModal) {
+        contactModal.classList.add('active');
+        document.body.style.overflow = 'hidden'; // Prevent body scroll
+    }
+}
+
+// Open modal when clicking Contact Me link
+if (contactLink && contactModal) {
+    contactLink.addEventListener('click', function(e) {
+        e.preventDefault();
+        openContactModal();
     });
 }
 
-// 处理浏览器后退时的缓存状态
-window.addEventListener('pageshow', (event) => {
-    if (event.persisted && loader) {
-        loader.classList.remove('active');
+// Open modal when clicking box1, box2, box3
+const boxes = document.querySelectorAll('.box');
+if (boxes.length > 0) {
+    boxes.forEach(box => {
+        box.addEventListener('click', function(e) {
+            e.preventDefault();
+            openContactModal();
+        });
+    });
+}
+
+// Close modal function
+function closeContactModal() {
+    if (contactModal) {
+        const modalContent = contactModal.querySelector('.modal-content');
+        if (modalContent) {
+            modalContent.style.animation = 'jellyBounceOut 0.4s ease-in forwards';
+            setTimeout(() => {
+                contactModal.classList.remove('active');
+                document.body.style.overflow = ''; // Restore body scroll
+                modalContent.style.animation = '';
+            }, 400);
+        } else {
+            contactModal.classList.remove('active');
+            document.body.style.overflow = '';
+        }
+    }
+}
+
+// Close modal when clicking close button
+if (closeModal && contactModal) {
+    closeModal.addEventListener('click', function() {
+        closeContactModal();
+    });
+}
+
+// Close modal when clicking outside
+if (contactModal) {
+    contactModal.addEventListener('click', function(e) {
+        if (e.target === contactModal) {
+            closeContactModal();
+        }
+    });
+}
+
+// Close modal when pressing Escape key
+document.addEventListener('keydown', function(e) {
+    if (e.key === 'Escape' && contactModal && contactModal.classList.contains('active')) {
+        closeContactModal();
     }
 });
-

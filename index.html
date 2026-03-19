@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -14,6 +15,7 @@
     <script defer src="js/dark-mode.js"></script>
     <script defer src="js/animations.js"></script>
 </head>
+
 <body>
     <!-- 页面过渡加载动画 -->
     <div id="page-transition-loader">
@@ -21,7 +23,7 @@
     </div>
 
     <canvas id="bg-canvas"></canvas>
-    
+
     <div class="site-wrapper">
         <header>
             <nav class="navbar">
@@ -31,10 +33,8 @@
                 </div>
                 <ul class="nav-links">
                     <li><a href="about.html" id="about-link">About</a></li>
-                    <li><a href="#experience">Experience</a></li>
-                    <li><a href="#projects">Projects</a></li>
-                    <li><a href="#achievements">Achievements</a></li>
-                    <li><a href="#contact" class="active">Contact</a></li>
+                    <li><a href="#projects">Projects(unfinished)</a></li>
+                    <li><a href="#contact">Contact Me</a></li>
                     <!-- 主题切换按钮 -->
                     <li>
                         <label class="switch">
@@ -61,23 +61,79 @@
                         To<br>Be Great.<br>Be Fantastic.
                     </p>
                     <div class="hero-actions">
-                        <a href="#resume" class="btn-resume">Resume</a>
+                        <a href="about.html" class="btn-resume">About</a>
                         <div class="social-links">
-                            <a href="#" class="social-icon"><i class="fab fa-github"></i></a>
-                            <a href="#" class="social-icon"><i class="fa-brands fa-qq"></i></a>
-                            <a href="#" class="social-icon"><i class="fa-brands fa-weixin"></i></a>
+                            <a href="https://github.com/Ayaka23333" target="_blank" class="social-icon"><i
+                                    class="fab fa-github"></i></a>
                         </div>
                     </div>
                 </div>
-                
+
                 <div class="hero-image-container">
-                    <div class="avatar-card">
-                        <img src="img/t1.jpg" alt="Ayaka Avatar" class="avatar">
+                    <div class="card">
+                        <div class="background">
+                        </div>
+                        <div class="logo">
+                        </div>
+                        <!-- QQ图标 -->
+                        <a href="#">
+                            <div class="box box1"><span class="icon"><svg viewBox="0 0 30 30"
+                                        xmlns="http://www.w3.org/2000/svg" class="svg">
+                                        <svg xmlns="http://www.w3.org/2000/svg"
+                                            viewBox="0 0 448 512"><!--!Font Awesome Free v7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.-->
+                                            <path
+                                                d="M434.1 420.4c-11.5 1.4-44.9-52.7-44.9-52.7 0 31.3-16.1 72.2-51 101.8 16.8 5.2 54.8 19.2 45.8 34.4-7.3 12.3-125.5 7.9-159.6 4-34.1 3.8-152.3 8.3-159.6-4-9-15.2 28.9-29.2 45.8-34.4-34.9-29.5-51.1-70.4-51.1-101.8 0 0-33.3 54.1-44.9 52.7-5.4-.6-12.4-29.6 9.3-99.7 10.3-33 22-60.5 40.1-105.8-3.1-116.9 45.2-215 160.3-215 113.7 0 163.2 96.1 160.3 215 18.1 45.2 29.9 72.9 40.1 105.8 21.8 70.1 14.7 99.1 9.3 99.7z" />
+                                        </svg>
+                                    </svg> </span></div>
+                        </a>
+                        <!-- Wechat图标 -->
+                        <a href="##">
+                            <div class="box box2"> <span class="icon"><svg viewBox="0 0 512 512"
+                                        xmlns="http://www.w3.org/2000/svg" class="svg">
+                                        <svg xmlns="http://www.w3.org/2000/svg"
+                                            viewBox="0 0 576 512"><!--!Font Awesome Free v7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.-->
+                                            <path
+                                                d="M385.2 167.6c6.4 0 12.6 .3 18.8 1.1-16.6-78.4-100.7-136.7-196.3-136.7-107.2 0-194.7 72.8-194.7 165.4 0 53.4 29.3 97.5 77.9 131.6l-19.3 58.6 68-34.1c24.4 4.8 43.8 9.7 68.2 9.7 6.2 0 12.1-.3 18.3-.8-4-12.9-6.2-26.6-6.2-40.8-.1-84.9 72.9-154 165.3-154zM280.7 114.7c14.5 0 24.2 9.7 24.2 24.4 0 14.5-9.7 24.2-24.2 24.2-14.8 0-29.3-9.7-29.3-24.2 .1-14.7 14.6-24.4 29.3-24.4zM144.3 163.3c-14.5 0-29.3-9.7-29.3-24.2 0-14.8 14.8-24.4 29.3-24.4 14.8 0 24.4 9.7 24.4 24.4 0 14.6-9.6 24.2-24.4 24.2zM563 319.4c0-77.9-77.9-141.3-165.4-141.3-92.7 0-165.4 63.4-165.4 141.3S305 460.7 397.6 460.7c19.3 0 38.9-5.1 58.6-9.9l53.4 29.3-14.8-48.6C534 402.1 563 363.2 563 319.4zM343.9 294.9c-9.7 0-19.3-9.7-19.3-19.6 0-9.7 9.7-19.3 19.3-19.3 14.8 0 24.4 9.7 24.4 19.3 0 10-9.7 19.6-24.4 19.6zm107.1 0c-9.7 0-19.3-9.7-19.3-19.6 0-9.7 9.7-19.3 19.3-19.3 14.5 0 24.4 9.7 24.4 19.3 .1 10-9.9 19.6-24.4 19.6z" />
+                                        </svg>
+                                    </svg></span></div>
+                        </a>
+                        <!--   -->
+                        <a href="##">
+                            <div class="box box3"> <span class="icon"><svg viewBox="0 0 512 512"
+                                        xmlns="http://www.w3.org/2000/svg" class="svg">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--!Font Awesome Free v7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.--><path d="M61.4 64C27.5 64 0 91.5 0 125.4 0 126.3 0 127.1 .1 128L0 128 0 384c0 35.3 28.7 64 64 64l384 0c35.3 0 64-28.7 64-64l0-256-.1 0c0-.9 .1-1.7 .1-2.6 0-33.9-27.5-61.4-61.4-61.4L61.4 64zM464 192.3L464 384c0 8.8-7.2 16-16 16L64 400c-8.8 0-16-7.2-16-16l0-191.7 154.8 117.4c31.4 23.9 74.9 23.9 106.4 0L464 192.3zM48 125.4C48 118 54 112 61.4 112l389.2 0c7.4 0 13.4 6 13.4 13.4 0 4.2-2 8.2-5.3 10.7L280.2 271.5c-14.3 10.8-34.1 10.8-48.4 0L53.3 136.1c-3.3-2.5-5.3-6.5-5.3-10.7z"/></svg>
+                                    </svg></span></div>
+                        </a>
+
                     </div>
                 </div>
             </section>
         </main>
     </div>
 
+    <!-- Contact Me Modal -->
+    <div id="contact-modal" class="modal-overlay">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>Contact Me</h2>
+            <div class="modal-cards-container cards">
+                <div class="modal-card card green">
+                    <p class="tip">Wechat</p>
+                    <img src="img/Wechat_2dcode.png" alt="Other" class="card-img">
+                </div>
+                <div class="modal-card card blue">
+                    <p class="tip">QQ</p>
+                    <img src="img/QQ_2dcode.png" alt="QQ" class="card-img">
+                </div>
+                <div class="modal-card card red">
+                    <p class="tip"><i class="fa-solid fa-phone"></i> & <i class="fa-regular fa-envelope"></i></p>
+                    <img src="img/PhoneNum.png" alt="PhoneNum" class="card-img">
+                </div>
+                
+                
+            </div>
+        </div>
+    </div>
 </body>
+
 </html>
