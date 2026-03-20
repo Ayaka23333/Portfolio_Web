@@ -94,8 +94,8 @@ body {
                 background-color: #ff4d4f;
                 /* pinkish-red */
                 color: white;
-                width: 28px;
-                height: 28px;
+                width: 20px;
+                height: 20px;
                 display: flex;
                 align-items: center;
                 justify-content: center;
@@ -180,9 +180,9 @@ header {
     width: 100%;
     z-index: 1000;
     padding: 1.5rem 0;
-    background-color: rgba(255, 255, 255, 0.7);
-    backdrop-filter: blur(12px);
-    -webkit-backdrop-filter: blur(12px);
+    background-color: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
     border-bottom: 1px solid rgba(0, 0, 0, 0.05);
     transition: all 0.3s ease;
 }
